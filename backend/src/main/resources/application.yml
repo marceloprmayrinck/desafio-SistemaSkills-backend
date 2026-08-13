@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sistema-skill-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sistema_skill
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+    open-in-view: false
+
+jwt:
+  secret: ${JWT_SECRET:c2lzdGVtYS1za2lsbC1kZXNhZmlvLW5la2ktc2VjcmV0LWtleS10cm9xdWUtaXNzby1lbS1wcm9kdWNhbw==}
+  expiration-ms: 86400000 # 24 horas
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs

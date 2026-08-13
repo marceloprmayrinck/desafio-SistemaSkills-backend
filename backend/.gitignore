@@ -1,0 +1,14 @@
+### Maven ###
+target/
+
+### IDE ###
+.idea/
+*.iml
+.vscode/
+
+### Sistema Operacional ###
+.DS_Store
+Thumbs.db
+
+### Spring Boot ###
+*.log
